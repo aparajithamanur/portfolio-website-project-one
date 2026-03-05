@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Portfolio</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Poppins;
+        background: #0d0d16;
+        color: white;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 80px;
+        background: #0d0d16;
+      }
+
+      .logo {
+        color: #6c63ff;
+        font-weight: 600;
+        font-size: 20px;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: white;
+        font-size: 14px;
+      }
+
+      nav a:hover {
+        color: #6c63ff;
+      }
+
+      .hero {
+        padding: 120px 80px;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+        line-height: 1.1;
+      }
+
+      .hero span {
+        color: #6c63ff;
+      }
+
+      .hero p {
+        margin-top: 20px;
+        color: #a0a0b5;
+        max-width: 500px;
+      }
+
+      .btn {
+        margin-top: 25px;
+        display: inline-block;
+        padding: 10px 20px;
+        background: #6c63ff;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+      }
+
+      section {
+        padding: 80px;
+      }
+
+      .about {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .box {
+        width: 300px;
+        height: 300px;
+        background: linear-gradient(135deg, #6c63ff, #ff6584);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 60px;
+      }
+
+      .skills {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .skill {
+        background: #1a1a2e;
+        padding: 15px 20px;
+        border-radius: 10px;
+      }
+
+      .projects {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .project {
+        background: #1a1a2e;
+        padding: 20px;
+        border-radius: 10px;
+        width: 250px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 30px;
+        color: #888;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">Aparajitha.</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero" id="home">
+      <h1>Hi, I'm <span>Aparajitha</span><br />AI & Data Science Student</h1>
+
+      <p>
+        I am currently studying B.E. in Artificial Intelligence and Data
+        Science. I enjoy learning programming and web development and building
+        small projects.
+      </p>
+
+      <a class="btn" href="#projects">View Projects</a>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+
+      <div class="about">
+        <div class="box">👩‍💻</div>
+
+        <p>
+          My name is Aparajitha Gayathri Manur. I am currently in 4th semester
+          B.E. Artificial Intelligence & Data Science. I am interested in
+          technology, programming and learning web development. Currently I am
+          also doing a frontend development internship.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">Data Structures</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="projects">
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>Simple portfolio website using HTML and CSS.</p>
+        </div>
+
+        <div class="project">
+          <h3>Macros & Me</h3>
+          <p>Nutrition tracker website concept.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>Phone: 8688123006</p>
+      <p>Email: aparajithamanur@gmail.com</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Aparajitha Gayathri Manur</p>
+    </footer>
+  </body>
+</html>
